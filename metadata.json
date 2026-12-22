@@ -1,0 +1,8 @@
+{
+  "name": "Meridian Ledger — Multi-Company Loan Record Management System",
+  "description": "Centralized multi-company, multi-branch microfinance loan record management platform with strict company isolation, single-approver workflow, double-entry accounting, collateral registry, collections workbench, and audit trail.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
